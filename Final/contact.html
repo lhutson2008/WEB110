@@ -1,0 +1,239 @@
+<!--Contact Page Form 12/3/26-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="grid.css" rel="stylesheet">
+    <title>Contact Me!</title> <!--Top of web page-->
+    <script src="jsForPhone.js" defer></script>
+    <style>
+    body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #cdabd5;
+  margin: 20px;
+}        
+ .container {
+  max-width: 700px;
+  background-color: rgb(103,102,102);
+  padding: 20px;
+  border-radius: 8px;
+  margin: auto;  
+  display: grid;  
+  grid-template-columns: 1fr;
+  gap: 20px;
+} 
+ input,select {
+     padding: 10px;
+     border: 2px solid white;
+     border-radius: 4px;
+     margin-bottom:20px;
+    }
+
+
+    input[type="radio"] {
+     margin: 0;
+    }
+
+    .radio-option {
+     display: flex;
+     align-items: center;
+     gap:10px;
+    }   
+   header {
+      text-align: center;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid rgb(103,102,102);
+      }
+
+     label {
+     display: block;
+     margin-bottom: 5px;
+     font-weight: bold;
+     color:#a0a0a0;
+        }
+    nav{ 
+      margin-top: auto;
+    }
+
+     h2, p {
+      margin: 10px;
+      margin-top: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size:1.3em;
+      color: #454343;
+        }
+
+      ul {
+       list-style-type: none;
+       margin: 10px;
+       padding: 10px;
+       background-color: rgb(103, 102, 102);
+       display: flex;
+      }
+    
+
+     .checkbox-option {
+       display: flex;
+       margin-bottom: 10px;
+        }
+
+      ul li a {
+       display: flex;
+       color: white;
+       padding: 10px 10px;
+       text-decoration: none;
+       font-family: Arial, sans-serif;
+       font-size: 1rem;
+       list-style-type: none;
+        }
+
+     ul li a:hover {
+      background-color: rgb(51, 51, 51);
+       }
+      input:user-valid,
+      select:user-valid {
+        background-color: rgb(58, 167, 58);
+        border: 2px solid #008000;
+        }
+
+      input:user-invalid,
+      select:user-invalid {
+        background-color: rgb(243, 137, 137);
+        border: 2px solid #c65252;
+        outline: 2px solid red;
+      }
+
+     footer {
+      text-align:center;
+      margin-top: 20px;
+      padding-top: 15px;
+        }
+  
+        
+    </style>   
+     
+  </head>
+  <body>
+  
+        
+        <nav> <!--Navigation-->
+            <ul>
+                <li> <a href="intro.html">Home</a></li>
+                <li> <a href="experience.html"> Experience</a></li>
+                <li> <a href="contactform.html">Contact</a></li>
+                <li><a href="digitalcardstart.html">Digital Card</a></li>
+            </ul>
+        
+        </nav>
+         <header>
+            <h2>Ways to contact me!</h2> <!--just a little information on how I preffer to be contacted-->
+              
+                <ul>
+                 <li>Phone</li>
+                 <li>Email</li>
+                 <li>Form</li>
+                </ul>
+          </header>
+   <section class="container">
+<h3>Contact Form</h3>
+<main>
+    <div class="form">
+        <form method="post" action="lkhutson08@gmail.com">
+
+            <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" required>
+            </div>
+
+             <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lastname" required>
+                </div>
+
+             <div class="form-group">    
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="Email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="123-456-7890" required>
+            </div>
+
+             <div class="contact-options">
+            <p>What is the best way for me to contact you?</p>
+            </div>
+
+            <div class="radio-option">
+            <input type="radio" id="email" name="contact" value="email"> 
+            <label for="email">Email</label>
+            </div>
+
+            <div class="radio-option">
+            <input type="radio" id="phone" name="contact" value="text"> 
+            <label for="phone">Phone</label>
+            </div>
+
+            <div class="radio-option">
+            <input type="radio" id="text" name="contact" value="text"> 
+            <label for="text">Text</label>
+            </div>
+
+
+        <p>What day(s) work best for you?</p>
+
+            <div class="checkbox-option">
+            <input type="checkbox" id="Sunday" name="Sunday" value="Sunday">
+            <label for="Sunday">Sunday</label><br>
+            </div>
+
+  
+            <div class="checkbox-option">
+            <input type="checkbox" id="Monday" name="Monday" value="Monday">
+            <label for="Monday">Monday</label><br>
+            </div>
+
+            <div class="checkbox-option">
+            <input type="checkbox" id="Tuesday" name="Tuesday" value="Tuesday">
+            <label for="Tuesday">Tuesday</label><br><br>
+            </div>
+
+            <div class="checkbox-option">
+            <input type="checkbox" id="Wednesday" name="Wednesday" value="Wednesday">
+            <label for="Wednesday">Wednesday</label><br><br>
+            </div>
+
+            <div class="checkbox-option">
+            <input type="checkbox" id="Thursday" name="Thursday" value="Thursday">
+            <label for="Thursday">Thursday</label><br><br>
+            </div>
+
+            <div class="checkbox-option">
+            <input type="checkbox" id="Friday" name="Friday"
+             value="Friday">
+            <label for="Friday">Friday</label><br><br> 
+            </div>
+            <div class="checkbox-option">
+            <input type="checkbox" id="Saturday" name="Saturday" value="Saturday">
+            <label for="Saturday">Saturday</label><br><br>
+            </div>
+
+            <p><label for="textarea">Let me know what year, make, and model your car is and a brief description of what you 
+              would like done:</label></p>
+              <textarea id="textarea" name="textarea" rows="50" cols="60"> Type Here</textarea>
+
+
+            <p>When is your birthday?</p>
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday" name="birthday"><br>
+            <input type="submit">
+            <input type="reset" value="Reset">
+ </form>
+</section>
+</main>
+
+
+</body>
