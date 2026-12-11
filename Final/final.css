@@ -1,11 +1,5 @@
 /* Lorelei Hutson styles sheet 12/3/26*/
-* {  /*means EVERYTHING*/
-    margin:0; 
-    padding:0; 
-    box-sizing:border-box;
-    height:100%;
-    width:100%;
- }
+
 
 
   body {
